@@ -349,25 +349,40 @@
                 </div>
                 <div class="row">
                     <div class="contact-form">
-                        <form>
-                            <div class="row">
-                                <div class="input-group">
-                                    <input type="text" placeholder="Name" class="input-control" required>
-                                </div>
-                                <div class="input-group">
-                                    <input type="text" placeholder="Email" class="input-control" required>
-                                </div>
-                                <div class="input-group">
-                                    <input type="text" placeholder="Subject" class="input-control" required>
-                                </div>
-                                <div class="input-group">
-                                    <textarea placeholder="Message" class="input-control" required></textarea>
-                                </div>
-                                <div class="submit-btn">
-                                    <button type="submit" class="btn">send message</button>
-                                </div>
-                            </div>
-                        </form>
+                        
+<form action="https://formsubmit.co/kamihela@outlook.com" method="POST" class="contact-form">
+  <!-- Email subject shown on the message you receive -->
+  <input type="hidden" name="_subject" value="New message from Portfolio">
+
+  <!-- OPTIONAL: Disable FormSubmit thank-you page and redirect to an anchor on your site -->
+  <input type="hidden" name="_next" value="https://kamihela.github.io/Portfolio2/#contact-thanks">
+
+  <!-- OPTIONAL: Disable reCAPTCHA (keep it true if spam becomes an issue) -->
+  <input type="hidden" name="_captcha" value="false">
+
+  <!-- OPTIONAL: CC another address (remove if not needed) -->
+  <!-- <input type="hidden" name="_cc" value="kamihela@digipix-mw.com"> -->
+
+  <!-- Honeypot anti-spam field (hidden) -->
+  <input type="text" name="_honey" style="display:none">
+
+  <!-- Visible fields (must include `name` attributes) -->
+  <div class="inputBox">
+    <input type="text" name="name" placeholder="your name" required>
+  </div>
+  <div class="inputBox">
+    <input type="email" name="email" placeholder="your email" required>
+  </div>
+  <div class="inputBox">
+    <input type="text" name="phone" placeholder="your phone (optional)">
+  </div>
+  <div class="inputBox">
+    <textarea name="message" placeholder="your message" rows="6" required></textarea>
+  </div>
+
+  <button type="submit" class="btn">send message</button>
+</form>
+
                     </div>
                     <div class="contact-info">
                         <div class="contact-info-item">
@@ -421,4 +436,5 @@
 
     <script src="js/script.js"></script>
 </body>
+
 </html>
